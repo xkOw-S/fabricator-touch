@@ -1,0 +1,16 @@
+[Unit]
+Description=Fabricator Touchscreen - JamaicaBoys Engineering
+After=systemd-modules-load.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/fabricator-touch
+ExecStart=/usr/bin/python3 -u /opt/fabricator-touch/fabricator-touch.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

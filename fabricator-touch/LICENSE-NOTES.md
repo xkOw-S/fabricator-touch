@@ -1,0 +1,3 @@
+# Licensing — publication checklist
+
+No license has been assigned by the project owner in this archive. Before public release, choose a license for the original Python code, service files and documentation (MIT is one possible choice). Confirm the provenance and redistribution terms of the recovered TFT35A initialization sequence before publishing the overlay. Do not assume the original vendor overlay has the same license as the new code. If necessary, publish the independently written touchscreen code separately and document how users can recover initialization values from their own display's original overlay.
